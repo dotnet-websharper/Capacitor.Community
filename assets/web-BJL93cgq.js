@@ -1,0 +1,1 @@
+import{d as e}from"./index-BGMJbB0L.js";var t=class extends e{async generateToken(){return{token:``}}};export{t as CapacitorDeviceCheckWeb};

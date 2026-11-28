@@ -1,0 +1,1 @@
+import{d as e}from"./index-BGMJbB0L.js";var t=class extends e{async setSystemBarsStyle(){this.unavailable(`not available for web`)}async showSystemBars(){this.unavailable(`not available for web`)}async hideSystemBars(){this.unavailable(`not available for web`)}};export{t as SafeAreaWeb};
