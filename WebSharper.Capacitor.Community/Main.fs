@@ -1175,7 +1175,7 @@ module Definition =
         let capSQLiteSyncDate = 
             Pattern.Config "capSQLiteSyncDate" {
                 Required = []
-                Optional = [ ("syncDate", T<int>) ]
+                Optional = [ ("syncDate", T<float>) ]
             }
 
         let capSQLiteImportOptions = 
